@@ -10,7 +10,7 @@ CONFIG = {
     "name": "Community Insurance Advocates",
     "domain": "communityinsuranceadvocates.org",          # e.g. "example.com" (no https://)
     "phone": "",             # e.g. "(412) 555-0100"
-    "email": "",             # e.g. "info@example.com"
+    "email": "mgmt@communityinsuranceadvocates.org",           # e.g. "info@example.com"
     "area": "Greater Pittsburgh",
 }
 
