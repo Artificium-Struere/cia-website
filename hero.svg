@@ -1,0 +1,41 @@
+  <svg viewBox="0 0 640 420" role="img" aria-label="Illustration of a row of houses under clearing storm clouds, with an inspector on a ladder checking a roof">
+   <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d5476"/><stop offset="1" stop-color="#8fb3cf"/></linearGradient>
+    <linearGradient id="rf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b5560"/><stop offset="1" stop-color="#2f363d"/></linearGradient>
+   </defs>
+   <rect width="640" height="420" fill="url(#sk)"/>
+   <circle cx="520" cy="96" r="46" fill="#ffd98a" opacity=".9"/>
+   <g fill="#5d7c97" opacity=".85"><ellipse cx="150" cy="70" rx="130" ry="38"/><ellipse cx="250" cy="50" rx="90" ry="34"/><ellipse cx="60" cy="60" rx="80" ry="30"/></g>
+   <g fill="#6f8ea8"><ellipse cx="420" cy="58" rx="90" ry="26"/><ellipse cx="350" cy="72" rx="70" ry="22"/></g>
+   <g stroke="#cfe0ee" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M90 108l-8 22M130 112l-8 22M170 106l-8 22M210 110l-8 22M250 98l-8 22M60 112l-8 22"/></g>
+   <path d="M0 300 Q160 270 320 296 T640 286 V420 H0Z" fill="#6a8f6f"/>
+   <path d="M0 330 Q200 310 400 330 T640 322 V420 H0Z" fill="#567a5b"/>
+   <!-- far house -->
+   <g><rect x="20" y="236" width="120" height="74" fill="#b9c6d1"/><path d="M10 240 80 192 150 240Z" fill="#59636d"/><rect x="66" y="268" width="24" height="42" fill="#7d8b97"/><rect x="30" y="252" width="22" height="18" fill="#e7f0f6"/><rect x="104" y="252" width="22" height="18" fill="#e7f0f6"/></g>
+   <!-- main house -->
+   <g>
+    <rect x="200" y="214" width="230" height="122" fill="#e8ddd0"/>
+    <rect x="200" y="214" width="34" height="122" fill="#d4c6b6"/>
+    <path d="M180 222 315 136 450 222Z" fill="url(#rf)"/>
+    <path d="M315 136 450 222H432L315 148Z" fill="#6b7580"/>
+    <g stroke="#3a424a" stroke-width="1.5" opacity=".7"><path d="M222 208h186M244 194h142M266 180h98M288 166h54"/></g>
+    <g fill="#9aa6b0"><circle cx="262" cy="190" r="4"/><circle cx="338" cy="172" r="4"/><circle cx="372" cy="200" r="4"/><circle cx="300" cy="204" r="4"/></g>
+    <rect x="292" y="268" width="40" height="68" fill="#7a4b33"/>
+    <rect x="226" y="246" width="44" height="36" fill="#dbe9f4" stroke="#fff" stroke-width="4"/>
+    <rect x="356" y="246" width="44" height="36" fill="#dbe9f4" stroke="#fff" stroke-width="4"/>
+    <rect x="396" y="150" width="20" height="44" fill="#9b6a52"/>
+   </g>
+   <!-- ladder and inspector -->
+   <g stroke="#c9ccd0" stroke-width="5" stroke-linecap="round"><path d="M452 336 418 214M474 336 440 214"/></g>
+   <g stroke="#c9ccd0" stroke-width="3"><path d="M447 316h22M441 294h22M435 272h22M429 250h22M423 230h22"/></g>
+   <g>
+    <circle cx="420" cy="166" r="11" fill="#e0b08f"/>
+    <path d="M408 160a12 12 0 0 1 24 0Z" fill="#ff6a2b"/>
+    <path d="M406 180q14-6 28 0l4 34h-36Z" fill="#ff6a2b"/>
+    <path d="M410 214l-4 26M432 214l6 24" stroke="#2c3e50" stroke-width="8" stroke-linecap="round"/>
+    <rect x="392" y="186" width="16" height="20" rx="2" fill="#fff" stroke="#2c3e50" stroke-width="2"/>
+   </g>
+   <!-- right house -->
+   <g><rect x="500" y="240" width="130" height="80" fill="#c7d4cf"/><path d="M488 246 565 194 642 246Z" fill="#525c66"/><rect x="552" y="276" width="26" height="44" fill="#47606b"/><rect x="512" y="258" width="26" height="20" fill="#e7f0f6"/><rect x="592" y="258" width="26" height="20" fill="#e7f0f6"/></g>
+   <path d="M0 420V372q320-20 640 0V420Z" fill="#46684b"/>
+  </svg>
